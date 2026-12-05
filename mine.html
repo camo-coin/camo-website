@@ -36,7 +36,7 @@
 <main class="wrap doc" id="start">
   <p class="kicker">// OPERATION: MINE · OPENS DEC 15, 2026 · 18:00 UTC</p>
   <h1>Mining guide</h1>
-  <p class="note"><strong>When to start:</strong> every mainnet block must be dated Dec 15, 2026 18:00 UTC or later. Nodes accept blocks dated up to 2 hours in the future, so blocks dated 18:00 are accepted from about <strong>16:00 UTC</strong>. Anyone can start then; we say it openly so nobody has an insider head start.</p>
+  <p class="note"><strong>When to start:</strong> mining opens Dec 15, 2026 at <strong>18:00 UTC</strong> for everyone. Every mainnet block must be dated 18:00 UTC or later, and during the first two hours nodes (v1.0.1 and later) accept blocks dated at most 2 minutes ahead of their clock, so nobody can start early or pre-mine. Use v1.0.1 or newer, and make sure your computer's clock is set automatically (if camod says a block is "ahead of local time" again and again, fix the clock and restart camod).</p>
   <p class="lede">CAMO is mined with RandomX, which runs best on ordinary CPUs. No special hardware, no pre-mine for sale. Practice on the <a href="stagenet.html">stagenet</a> first: it uses the same steps.</p>
 
   <dl class="stats stats-wide doc-stats">
@@ -48,9 +48,9 @@
 
   <section class="doc-sec">
     <h2><span class="step">01</span> Get a wallet address</h2>
-    <p>Mined coins go to your address, so make a wallet first. With the CAMO software (<a href="https://github.com/thedifference7717-sys/camo/releases/tag/v1.0.0">signed v1.0.0 downloads</a>; <a href="verify.html">verify first</a>):</p>
+    <p>Mined coins go to your address, so make a wallet first. With the CAMO software (<a href="https://github.com/thedifference7717-sys/camo/releases/tag/v1.0.1">signed v1.0.1 downloads</a>; <a href="verify.html">verify first</a>):</p>
 <pre><code>./camo-wallet-cli --generate-new-wallet my-wallet</code></pre>
-    <p>Write the 25 words on paper and keep them offline. Mainnet addresses start with <strong>C</strong>. The <a href="https://github.com/thedifference7717-sys/ghillie/releases/tag/v0.9.0">Ghillie desktop wallet</a> does the same in a few clicks.</p>
+    <p>Write the 25 words on paper and keep them offline. Mainnet addresses start with <strong>C</strong>. The <a href="https://github.com/thedifference7717-sys/ghillie/releases/tag/v0.9.1">Ghillie desktop wallet</a> does the same in a few clicks.</p>
   </section>
 
   <section class="doc-sec peek-host"><span class="seal-peek" aria-hidden="true"><span class="seal-mover"><img src="assets/seals/seal-forge-peek.svg" alt="" width="156" height="81" loading="lazy" title="Seal Forge"></span></span>
