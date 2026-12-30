@@ -25,7 +25,7 @@
     </a>
     <div class="nav-links">
       <a href="home.html">HOME</a>
-      <a href="stagenet.html">STAGENET</a>
+      <a href="stagenet.html">PRACTICE</a>
       <a href="mine.html" aria-current="page">MINING GUIDE</a>
       <a href="faq.html">FAQ</a>
     </div>
@@ -34,10 +34,10 @@
 </header>
 
 <main class="wrap doc" id="start">
-  <p class="kicker">// OPERATION: MINE · OPENS DEC 15, 2026 · 18:00 UTC</p>
+  <p class="kicker">// OPERATION: MINE · OPEN SINCE DEC 15, 2026</p>
   <h1>Mining guide</h1>
-  <p class="note"><strong>When to start:</strong> mining opens Dec 15, 2026 at <strong>18:00 UTC</strong> for everyone. Every mainnet block must be dated 18:00 UTC or later, and during the first two hours nodes (v1.0.1 and later) accept blocks dated at most 2 minutes ahead of their clock, so nobody can start early or pre-mine. Use v1.0.1 or newer, and make sure your computer's clock is set automatically (if camod says a block is "ahead of local time" again and again, fix the clock and restart camod). On launch day, start the node a few minutes early so it connects, but <strong>start mining at 18:00</strong>: before then every block is invalid, so camod prints <code>mined block failed verification</code> (XMRig: rejected blocks) many times a second until 18:00. Harmless, and it stops by itself.</p>
-  <p class="lede">CAMO is mined with RandomX, which runs best on ordinary CPUs. No special hardware, no pre-mine for sale. Practice on the <a href="stagenet.html">stagenet</a> first: it uses the same steps.</p>
+  <p class="note"><strong>Open to everyone since Dec 15, 2026, 18:00 UTC.</strong> Nobody could start early: every node refuses blocks dated before that moment. Use the newest version, and make sure your computer's clock is set automatically. If <code>camod</code> says a block is "ahead of local time" again and again, fix the clock and restart it.</p>
+  <p class="lede">CAMO is mined with RandomX, which runs best on ordinary CPUs. No special hardware, no pre-mine for sale. You can practice on <a href="stagenet.html">your own test chain</a> first: it uses the same steps.</p>
 
   <dl class="stats stats-wide doc-stats">
     <div><dt>ALGORITHM</dt><dd>RandomX</dd><p>XMRig: <code>-a rx/0</code></p></div>
@@ -95,6 +95,8 @@
 
   <section class="doc-sec">
     <h2><span class="step">03</span> About pools</h2>
+    <!-- Dec 30, 2026: remove together with the box on status.html. -->
+    <div class="callout" id="pool-notice"><p><strong>Right now, one pool finds more than half of the blocks.</strong> That makes payments less safe for everyone. Please pick one of the smaller pools at the top of this list, or mine solo.</p></div>
     <ul class="ticks">
       <li><strong>Community pools</strong> (listed once their mainnet blocks and payouts were checked; smallest first, as of Dec 28, 2026). Please pick a small one: CAMO is safest when no single pool finds most of the blocks.
         <ul>
@@ -143,7 +145,7 @@
     <h2><span class="step">06</span> Control it from your phone</h2>
     <p>Ghillie for phones has a <b>Rigs</b> screen: start, stop, set CPU threads and watch the hash rate of mining on your own computers. The computer does the mining; the phone is the remote.</p>
     <ol class="ticks">
-      <li>On the computer that runs <code>camod</code>, get the rig helper: <a href="https://github.com/camo-coin/camo/blob/main/contrib/camo/tools/ghillie-rig-agent.py" rel="noopener">ghillie-rig-agent.py</a> (one Python file, no installs; macOS and Linux include Python 3).</li>
+      <li>On the computer that runs <code>camod</code>, get the rig helper: <a href="https://github.com/camo-coin/camo/blob/v1.0.2/contrib/camo/tools/ghillie-rig-agent.py" rel="noopener">ghillie-rig-agent.py</a> (one Python file, no installs; macOS and Linux include Python 3).</li>
       <li>Set it up once with your CAMO address: <code>python3 ghillie-rig-agent.py setup --address C…</code></li>
       <li>Show the pairing code: <code>python3 ghillie-rig-agent.py pair</code>. In Ghillie: Rigs &gt; Pair a computer &gt; paste or scan it.</li>
       <li>Leave <code>python3 ghillie-rig-agent.py run</code> running next to camod.</li>
@@ -164,7 +166,7 @@
     </div>
     <nav class="footer-links" aria-label="Footer">
       <a href="home.html">HOME</a>
-      <a href="stagenet.html">STAGENET</a>
+      <a href="stagenet.html">PRACTICE</a>
       <a href="faq.html">FAQ</a>
       <a href="status.html">NETWORK STATUS</a>
       <a href="launch.html">HOW TO JOIN</a>
