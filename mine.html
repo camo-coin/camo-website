@@ -135,14 +135,19 @@
       <dt>Is there an official guide for mining with an AI agent?</dt>
       <dd>No. If you let an AI agent set up mining, check every command yourself, and download miners only from the official sources on this page.</dd>
       <dt>My miner says "0 H/s" or no blocks come in. Why?</dt>
-      <dd>Usually the computer is out of memory: RandomX needs free RAM, and dozens of open browser tabs can starve it. Type <code>status</code> in the camod window to see your hash rate. If it's 0, close apps or restart the computer, then start mining again. A sleeping computer doesn't mine either.</dd>
+      <dd>Usually the computer is out of memory: RandomX needs free RAM, and dozens of open browser tabs can starve it. To see your hash rate, type <code>status</code> in the camod window (option A) or press <code>h</code> in the XMRig window. If it's 0, close apps or restart the computer, then start mining again. A sleeping computer doesn't mine either.</dd>
+      <dt>How do I know that XMRig is working?</dt>
+      <dd>Press <code>h</code> in its window to see your speed. In a pool, every "accepted" line is a piece of work that counts. When you mine solo, "accepted" means you found a whole block, so with one computer it can take days or much longer until the first one. camod's <code>status</code> says "not mining" while XMRig runs. That's normal: it only knows its own miner.</dd>
+      <dt>Can I run camod's miner and XMRig together?</dt>
+      <dd>Better not. They take computing power from each other, and each one needs more than 2 GB of memory. To use XMRig, start camod without <code>--start-mining</code>.</dd>
       <dt>Does mining hurt my computer?</dt>
       <dd>It runs the CPU at full load, so it gets warm and uses more power. Keep it ventilated, and use fewer threads (<code>-t 2</code>) if you want to keep using it.</dd>
     </dl>
   </section>
   <section class="doc-sec" id="rigs">
     <h2><span class="step">06</span> Control it from your phone</h2>
-    <p>Ghillie for phones has a <b>Rigs</b> screen: start, stop, set CPU threads and watch the hash rate of mining on your own computers. The computer does the mining; the phone is the remote.</p>
+    <p>Ghillie for phones has a <b>Rigs</b> screen: start, stop, set CPU threads and watch the hash rate of mining on your own computers. The computer does the mining; the phone is the remote. Ghillie for phones isn't out yet: it's planned for the first quarter of 2027.</p>
+    <p>Rigs works with the miner built into <code>camod</code> (option A). It doesn't show or control XMRig.</p>
     <ol class="ticks">
       <li>On the computer that runs <code>camod</code>, get the rig helper: <a href="https://github.com/camo-coin/camo/blob/v1.0.2/contrib/camo/tools/ghillie-rig-agent.py" rel="noopener">ghillie-rig-agent.py</a> (one Python file, no installs; macOS and Linux include Python 3).</li>
       <li>Set it up once with your CAMO address: <code>python3 ghillie-rig-agent.py setup --address C…</code></li>
